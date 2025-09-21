@@ -1,0 +1,6 @@
+Node.js is a powerful JavaScript runtime software built on Chrome's V8 engine.  
+It allows developers to run JavaScript on the server side.  
+One of its main strengths is handling asynchronous operations.  
+This makes it very efficient for I/O-heavy tasks.  
+With Node.js, applications can scale easily.  
+Many popular web platforms today are powered by Node.js.
